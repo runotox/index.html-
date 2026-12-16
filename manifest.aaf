@@ -1,0 +1,24 @@
+{
+  "name": "RUNOTOX",
+  "short_name": "RUNOTOX",
+  "description": "Лента, магазин, мессенджер и голосовая рулетка",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#2563eb",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://ui-avatars.com/api/?name=R&background=2563eb&color=fff&size=192&bold=true",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://ui-avatars.com/api/?name=R&background=2563eb&color=fff&size=512&bold=true",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
